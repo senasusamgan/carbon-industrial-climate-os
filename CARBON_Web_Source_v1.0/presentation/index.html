@@ -1,15 +1,236 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CARBON / Presentation</title><style>
-*{box-sizing:border-box}body{margin:0;background:#f6faf8;color:#173c35;font:18px/1.5 Inter,Arial,sans-serif}a{color:inherit}button{font:inherit;cursor:pointer}header,footer{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 5vw;background:#fff}header{border-bottom:1px solid #dce8e2}header strong{font-size:24px;letter-spacing:-1px}header small{font-size:12px;color:#57736c}button,.btn{background:#fff;border:1px solid #c4d8ce;border-radius:7px;color:#173c35;padding:9px 16px;text-decoration:none;display:inline-block}button:disabled{opacity:.35;cursor:default}.primary{background:#087e69;color:#fff;border-color:#087e69}main{min-height:calc(100svh - 145px);display:grid;align-items:center;padding:3vw 6vw}article{display:none;width:100%;max-width:1500px;margin:auto}article.active{display:block}.kicker{font-size:13px;font-weight:700;letter-spacing:.13em;color:#087e69;text-transform:uppercase}h1{font-size:clamp(36px,5.4vw,88px);line-height:1.02;letter-spacing:-.045em;margin:.25em 0}h2{font-size:clamp(28px,3.5vw,57px);line-height:1.1;letter-spacing:-.035em;margin:.3em 0}p{max-width:64ch;color:#526e65;margin:.5em 0}.split{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:center}.hero{width:100%;border-radius:10px;display:block}.big{font-size:clamp(36px,5vw,75px);font-weight:700;letter-spacing:-.06em;color:#087e69;line-height:1.05}.metrics{display:flex;gap:3vw;flex-wrap:wrap;margin:25px 0}.metrics>div{min-width:120px}.metrics small,.note{font-size:13px;color:#57736c}.flow{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}.flow span{padding:12px 15px;background:#e5f1eb;border-radius:5px;font-weight:600}.line{height:1px;background:#cadfd5;margin:20px 0}.table{border-collapse:collapse;width:100%;font-size:clamp(14px,1.7vw,22px)}td,th{text-align:left;padding:12px;border-bottom:1px solid #d3e3db}th{font-size:.75em;color:#57736c}.formula{font-size:clamp(20px,2.7vw,40px);font-weight:600;letter-spacing:-.025em}.layouts{display:grid;grid-template-columns:1fr 1fr;gap:15px}.layouts svg{width:100%;max-height:38vh;background:white}.progress{display:flex;gap:5px;flex:1;max-width:380px}.progress button{padding:0;height:7px;flex:1;border:0;background:#d9e6df;border-radius:3px}.progress button.on{background:#087e69}footer{border-top:1px solid #dce8e2}footer .controls{display:flex;gap:8px;align-items:center}.reveal{text-align:center}.reveal p{margin:12px auto}.reveal h1{max-width:13ch;margin:15px auto}.qr{width:145px;height:145px;object-fit:contain;background:white;padding:5px}.source{font-size:14px;color:#087e69;display:inline-block;margin-top:14px}.tag{font-size:12px;border:1px solid #bfd4ca;padding:4px 8px;border-radius:4px;display:inline-block;color:#526e65} @media(max-width:760px){.split{grid-template-columns:1fr;gap:18px}main{padding:25px 5vw;min-height:75svh}header small{display:none}header,footer{padding:12px 4vw}footer{flex-wrap:wrap}.progress{min-width:100%;order:2}.hero{max-height:42vh;object-fit:contain}.layouts svg{max-height:30vh}}@media print{header,footer{display:none}main{display:block;padding:0}article{display:block!important;page-break-after:always;padding:30px;min-height:90vh}}
-</style></head><body><header><a href="/" style="text-decoration:none"><strong>CARBON.</strong> <small>INDUSTRIAL CLIMATE OS</small></a><div><a class="btn" href="/">Case study</a> <button id="fs" aria-label="Toggle fullscreen">Full screen</button></div></header><main>
-<article class="active"><div class="split"><div><span class="kicker">IE101 / Industrial Engineering</span><h1>The factory<br>behind <span style="color:#087e69">clean.</span></h1><p>One ordinary product. An entire system of engineering decisions.</p><span class="tag">Illustrative detergent manufacturing case</span></div><img class="hero" src="../assets/virtual-plant.webp" alt="Conceptual detergent factory"></div></article>
-<article><div class="split"><div><span class="kicker">01 / Observe</span><h2>Demand is not the only constraint.</h2><p>Our selected system is a powder detergent plant, from incoming materials to finished product dispatch.</p><div class="metrics"><div><div class="big">90 t</div><small>Daily demand</small></div><div><div class="big">100 t</div><small>Daily capacity</small></div></div><p class="note">All plant figures are case assumptions, not measured industrial data.</p><a class="source" href="/#observe">Explore the case study ↗</a></div><img class="hero" src="../assets/virtual-plant.webp" alt="Conceptual factory"></div></article>
-<article><span class="kicker">02 / Identify</span><h2>Meeting demand does not mean using resources well.</h2><div class="metrics"><div><div class="big">100%</div><small>Aggregate demand met</small></div><div><div class="big">€17,600</div><small>Baseline variable cost / day</small></div><div><div class="big">43,000</div><small>kWh / day</small></div></div><div class="line"></div><div class="split"><p><b>Research question</b><br>How can the factory meet demand under capacity constraints while reducing variable costs and evaluating resource use and investment risk?</p><p><b>Potential causes to investigate</b><br>Non-optimized product mix, inventory ordering, internal transport and unrecovered heat. These are hypotheses, not verified root causes.</p></div><a class="source" href="/#identify">Problem &amp; root cause analysis ↗</a></article>
-<article><span class="kicker">03 / Analysis</span><h2>A factory is a connected system.</h2><div class="flow"><span>Storage</span> → <span>Mixing</span> → <span>Spray drying</span> → <span>Finishing</span> → <span>Packing</span></div><div class="split"><img class="hero" src="../assets/virtual-plant.webp" alt="Conceptual production zones"><div><p><b>Inputs:</b> materials, energy, labor, customer orders.</p><p><b>Transformation:</b> production, material handling, work in process.</p><p><b>Outputs:</b> finished goods, costs, waste and emissions.</p><div class="line"></div><p>Spray dryer bottleneck: <b>5 t/h × 20 h = 100 t/day</b>. Baseline capacity utilization: <b>90%</b> · 18 h active, 2 h spare.</p><a class="source" href="/#analysis">Full system analysis ↗</a></div></div></article>
-<article><span class="kicker">03 / Analysis · Facility layout</span><h2>Move less. Produce the same.</h2><div class="split"><div class="layouts"><div><small>Reference · 120 m</small><svg aria-label="Conceptual block layout with Manhattan routes" role="img" viewBox="0 0 340 310"><defs><pattern height="35" id="lg0" patternUnits="userSpaceOnUse" width="35"><path d="M35 0H0V35" fill="none" stroke="#dfe9e4" stroke-width="1"></path></pattern></defs><rect fill="url(#lg0)" height="280" rx="5" stroke="#cbded5" width="280" x="30" y="25"></rect><path d="M65.0 60.0 H170.0 V60.0" fill="none" stroke="#008b72" stroke-dasharray="5 4" stroke-width="3"></path><text fill="#087e69" font-size="10" text-anchor="middle" x="117.5" y="51.0">30 m</text><path d="M170.0 60.0 H170.0 V165.0" fill="none" stroke="#008b72" stroke-dasharray="5 4" stroke-width="3"></path><text fill="#087e69" font-size="10" text-anchor="middle" x="181.0" y="112.5">30 m</text><path d="M170.0 165.0 H65.0 V165.0" fill="none" stroke="#008b72" stroke-dasharray="5 4" stroke-width="3"></path><text fill="#087e69" font-size="10" text-anchor="middle" x="117.5" y="156.0">30 m</text><path d="M65.0 165.0 H65.0 V270.0" fill="none" stroke="#008b72" stroke-dasharray="5 4" stroke-width="3"></path><text fill="#087e69" font-size="10" text-anchor="middle" x="76.0" y="217.5">30 m</text><rect fill="#dcebe5" height="32" rx="5" stroke="#8eb6a7" width="60" x="35.0" y="44.0"></rect><text fill="#173c35" font-size="9" font-weight="bold" text-anchor="middle" x="65.0" y="63.0">Storage</text><rect fill="#dcebf0" height="32" rx="5" stroke="#8eb6a7" width="60" x="140.0" y="44.0"></rect><text fill="#173c35" font-size="9" font-weight="bold" text-anchor="middle" x="170.0" y="63.0">Mixing</text><rect fill="#f5e8d0" height="32" rx="5" stroke="#8eb6a7" width="60" x="140.0" y="149.0"></rect><text fill="#173c35" font-size="9" font-weight="bold" text-anchor="middle" x="170.0" y="168.0">Drying</text><rect fill="#dcebe5" height="32" rx="5" stroke="#8eb6a7" width="60" x="35.0" y="149.0"></rect><text fill="#173c35" font-size="9" font-weight="bold" text-anchor="middle" x="65.0" y="168.0">Finishing</text><rect fill="#dcebf0" height="32" rx="5" stroke="#8eb6a7" width="60" x="35.0" y="254.0"></rect><text fill="#173c35" font-size="9" font-weight="bold" text-anchor="middle" x="65.0" y="273.0">Packing</text></svg></div><div><small>Proposed · 80 m</small><svg aria-label="Conceptual block layout with Manhattan routes" role="img" viewBox="0 0 340 310"><defs><pattern height="35" id="lg1" patternUnits="userSpaceOnUse" width="35"><path d="M35 0H0V35" fill="none" stroke="#dfe9e4" stroke-width="1"></path></pattern></defs><rect fill="url(#lg1)" height="280" rx="5" stroke="#cbded5" width="280" x="30" y="25"></rect><path d="M65.0 60.0 H135.0 V60.0" fill="none" stroke="#008b72" stroke-dasharray="5 4" stroke-width="3"></path><text fill="#087e69" font-size="10" text-anchor="middle" x="100.0" y="51.0">20 m</text><path d="M135.0 60.0 H205.0 V60.0" fill="none" stroke="#008b72" stroke-dasharray="5 4" stroke-width="3"></path><text fill="#087e69" font-size="10" text-anchor="middle" x="170.0" y="51.0">20 m</text><path d="M205.0 60.0 H205.0 V130.0" fill="none" stroke="#008b72" stroke-dasharray="5 4" stroke-width="3"></path><text fill="#087e69" font-size="10" text-anchor="middle" x="216.0" y="95.0">20 m</text><path d="M205.0 130.0 H275.0 V130.0" fill="none" stroke="#008b72" stroke-dasharray="5 4" stroke-width="3"></path><text fill="#087e69" font-size="10" text-anchor="middle" x="240.0" y="121.0">20 m</text><rect fill="#dcebe5" height="32" rx="5" stroke="#8eb6a7" width="60" x="35.0" y="44.0"></rect><text fill="#173c35" font-size="9" font-weight="bold" text-anchor="middle" x="65.0" y="63.0">Storage</text><rect fill="#dcebf0" height="32" rx="5" stroke="#8eb6a7" width="60" x="105.0" y="44.0"></rect><text fill="#173c35" font-size="9" font-weight="bold" text-anchor="middle" x="135.0" y="63.0">Mixing</text><rect fill="#f5e8d0" height="32" rx="5" stroke="#8eb6a7" width="60" x="175.0" y="44.0"></rect><text fill="#173c35" font-size="9" font-weight="bold" text-anchor="middle" x="205.0" y="63.0">Drying</text><rect fill="#dcebe5" height="32" rx="5" stroke="#8eb6a7" width="60" x="175.0" y="114.0"></rect><text fill="#173c35" font-size="9" font-weight="bold" text-anchor="middle" x="205.0" y="133.0">Finishing</text><rect fill="#dcebf0" height="32" rx="5" stroke="#8eb6a7" width="60" x="245.0" y="114.0"></rect><text fill="#173c35" font-size="9" font-weight="bold" text-anchor="middle" x="275.0" y="133.0">Packing</text></svg></div></div><div><div class="big">−33.3%</div><p>Modeled load–distance reduction at unchanged output.</p><div class="formula">LD = Σ Fᵢⱼ dᵢⱼ</div><p class="note">Conceptual department centers; finished-product-equivalent flow. Relocation cost, safety and equipment constraints require feasibility checks.</p><a class="source" href="/#layout">Layout Lab ↗</a></div></div></article>
-<article><span class="kicker">04 / Develop solutions</span><h2>Optimize the decision, not just the machine.</h2><div class="split"><div><div class="formula">min E = 400x₁ + 600x₂</div><p>x₁ = Standard detergent; x₂ = Intensive detergent (tonnes/day).</p><p>x₁ + x₂ = 90; x₁ + x₂ ≤ 100<br>x₁ ≥ 30, x₂ ≥ 20</p><p class="note">Flexible product commitments; not fixed SKU orders. Nonnegative variables.</p></div><div><table class="table"><tr><th>Product</th><th>Reference</th><th>Optimal</th></tr><tr><td>Standard</td><td>55 t</td><td>70 t</td></tr><tr><td>Intensive</td><td>35 t</td><td>20 t</td></tr></table><div class="metrics"><div><div class="big">€600</div><small>Daily modeled savings</small></div></div><p>Linked inventory model: theoretical EOQ ≈ 477.49 t/order.</p></div></div><a class="source" href="/#develop">Models and assumptions ↗</a></article>
-<article><span class="kicker">05 / Evaluate · Uncertainty</span><h2>What if tomorrow is different?</h2><div class="split"><div><p>Equipment failure reduces daily capacity to 80 tonnes against a 90-tonne requirement.</p><table class="table"><tr><th>Response</th><th>Delivered</th><th>Extra cost</th></tr><tr><td>Backlog</td><td>80 t</td><td>€0*</td></tr><tr><td>Overtime</td><td>90 t</td><td>€600</td></tr><tr><td>External supply</td><td>90 t</td><td>€1,000</td></tr></table><p class="note">*Backlog penalties excluded. Feasibility depends on labor, equipment and supply.</p></div><div><span class="kicker">Heat recovery decision</span><p>Strong/weak gas saving: 15%/3% (60%/40%).<br>Six branches: price 0.80× / 1.00× / 1.35×.<br>Modeled five-year loss probability: 40%.</p><div class="big">TRY 3.496m</div><small>Expected incremental 5-year net benefit (vs LP).</small><p class="note">CAPEX TRY 2.5m; five years undiscounted. Validate before WHR commitment.</p></div></div><a class="source" href="/#uncertainty">Risk Lab ↗</a></article>
-<article><span class="kicker">05 / Evaluate · Trade-offs</span><h2>Same output. Different resource use.</h2><table class="table"><tr><th>Daily performance</th><th>Reference</th><th>Optimized</th></tr><tr><td>Production</td><td>90 t</td><td>90 t</td></tr><tr><td>Variable cost</td><td>€17,600</td><td>€17,000</td></tr><tr><td>Energy</td><td>43,000 kWh</td><td>40,000 kWh</td></tr><tr><td>Energy productivity</td><td>2.09 kg/kWh</td><td>2.25 kg/kWh</td></tr><tr><td>Annual CO₂e</td><td>3,948.61 t</td><td>3,673.12 t</td></tr></table><div class="metrics"><div><div class="big">−3.4%</div><small>Variable cost</small></div><div><div class="big">−7.0%</div><small>Energy use</small></div></div><p class="note">LP + expected WHR: 37,702 kWh/day and 3,545.45 t CO₂e/year (−10.21% vs baseline). ETKB 2024 / IPCC 2006 + AR5; 300 days/year. Model results, not measured performance.</p><a class="source" href="/#sources">Evidence and assumptions ↗</a></article>
-<article class="reveal"><span class="kicker">06 / Implement</span><h1>You've studied the factory.<br><span style="color:#087e69">Now run it.</span></h1><p>Take control of production, respond to a disruption and evaluate an investment.</p><a class="btn primary" href="/#demo">Enter the live simulation →</a><p class="note">Audience access: carbon-industrial-climate-os.vercel.app<br>Use the official QR code on the companion slide or handout.</p></article>
-</main><footer><div class="controls"><button id="prev">← Previous</button><button id="next" class="primary">Next →</button></div><div class="progress" id="progress"></div><span id="count" class="note" aria-live="polite"></span></footer><script>
-const slides=[...document.querySelectorAll('article')],progress=document.getElementById('progress');let current=0;const prev=document.getElementById('prev'),next=document.getElementById('next');slides.forEach((_,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','Slide '+(i+1));b.onclick=()=>show(i);progress.append(b)});function show(i){current=Math.max(0,Math.min(slides.length-1,i));slides.forEach((s,j)=>s.classList.toggle('active',j===current));[...progress.children].forEach((b,j)=>{b.classList.toggle('on',j<=current);b.setAttribute('aria-current',j===current?'step':'false')});prev.disabled=current===0;next.disabled=current===slides.length-1;document.getElementById('count').textContent=(current+1)+' / '+slides.length;history.replaceState(null,'','#'+(current+1));window.scrollTo(0,0)}prev.onclick=()=>show(current-1);next.onclick=()=>show(current+1);document.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||/BUTTON|INPUT|A/.test(document.activeElement.tagName)&&e.key===' ')return;if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();show(current+1)}if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();show(current-1)}if(e.key==='Home')show(0);if(e.key==='End')show(slides.length-1)});document.getElementById('fs').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch(e){}};show((parseInt(location.hash.slice(1),10)||1)-1);
-</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f3f8f6">
+<title>CARBON / The factory behind clean — presentation</title>
+<style>
+:root{--bg:#f3f8f6;--ink:#163c36;--green:#087d6b;--muted:#536e67;--light:#dcebe5;--border:#cfdfd8;--white:#fff;--bad:#a94b43}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+body{display:flex;flex-direction:column;min-height:100dvh}
+a{color:inherit}
+button,.button{font:inherit;cursor:pointer;text-decoration:none;white-space:nowrap;padding:8px 13px;border:1px solid #c8dcd3;border-radius:5px;background:white;color:var(--ink);display:inline-flex;align-items:center;justify-content:center;gap:6px;line-height:1.2}
+button:hover,.button:hover{background:#e5f1eb}
+button:focus-visible,a:focus-visible{outline:3px solid #259d88;outline-offset:3px}
+button:disabled{opacity:.34;cursor:default}
+.primary{background:var(--green);border-color:var(--green);color:white}
+.primary:hover{background:#076b5b;color:white}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 3vw;background:#fff;border-bottom:1px solid var(--border);min-height:50px}
+header .brand{display:flex;align-items:center;gap:11px;text-decoration:none}
+.brand strong{font-size:22px;letter-spacing:-1px}
+.brand small{font-size:10px;letter-spacing:.12em;color:var(--muted);font-weight:700}
+.header-actions,.controls{display:flex;align-items:center;gap:8px}
+footer{border-top:1px solid var(--border);border-bottom:none;min-height:50px}
+main{flex:1;display:grid;place-items:center;padding:12px 24px;min-width:0}
+.deck{width:min(100%,calc((100dvh - 124px)*16/9),1500px);container-type:inline-size;aspect-ratio:16/9;position:relative;background:var(--bg);margin:auto;box-shadow:0 0 0 1px #dfeae5}
+.slide{position:relative;width:100%;height:100%;padding:3.4cqw 5cqw 3cqw;display:none;flex-direction:column;overflow:hidden}
+.slide.active{display:flex}
+.slide-head{margin-bottom:2.3cqw;flex:none}
+.kicker{font-size:1.34cqw;line-height:1.3;color:var(--green);font-weight:700;letter-spacing:.02em;text-transform:uppercase;margin:0 0 1.35cqw}
+h1,h2,h3,p{margin:0}
+h1{font-size:5.6cqw;letter-spacing:-.045em;line-height:1.13}
+h2{font-size:3.15cqw;letter-spacing:-.035em;line-height:1.12}
+h3{font-size:2.1cqw;letter-spacing:-.02em;line-height:1.2}
+.subtitle{font-size:1.7cqw;line-height:1.35;color:var(--muted);margin-top:1.65cqw}
+.content{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:1.65cqw}
+.source{flex:none;display:block;margin-top:1.3cqw;font-size:1.06cqw;line-height:1.35;color:var(--muted);font-style:italic}
+.source a{text-decoration:none}.source a:hover{text-decoration:underline}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:4.2cqw;align-items:start}
+.split.wide{grid-template-columns:1.7fr 1fr;gap:2.7cqw}.results-grid{grid-template-columns:1.35fr 1fr;gap:2.6cqw}
+.equal{align-items:center}
+.metric-number{font-size:4.55cqw;color:var(--green);font-weight:700;letter-spacing:-.045em;line-height:1.12}
+.metric-number.small{font-size:3.3cqw}
+.metric-label{font-size:1.8cqw;color:var(--muted);line-height:1.28;margin-top:.85cqw}
+.muted{color:var(--muted)}
+.emphasis{color:var(--green);font-weight:700}
+.note{font-size:1.55cqw;line-height:1.38;color:var(--muted)}
+.body{font-size:1.82cqw;line-height:1.34;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:1.84cqw;line-height:1.2;table-layout:auto}
+th,td{text-align:right;padding:1.1cqw .9cqw;border:1px solid #cfdfd8;vertical-align:middle}
+th:first-child,td:first-child{text-align:left}
+th{color:white;background:var(--ink);font-weight:700}
+td{background:#fff}
+tbody tr:nth-child(even) td{background:#e8f1ed}
+table.compact{font-size:1.48cqw}
+table.compact td,table.compact th{padding:1cqw .65cqw}
+.bar{height:1.8cqw;background:var(--light);width:100%;display:flex;overflow:hidden}
+.bar>span{display:block;background:var(--green);height:100%}
+.bar-labels{display:flex;justify-content:space-between;align-items:center;gap:1.2cqw;font-size:2.15cqw;margin-top:.9cqw}
+.bar-labels b{color:var(--green)}
+.cover{padding:6.5cqw 5cqw 5.5cqw;justify-content:center}
+.cover .cover-text{position:relative;z-index:1;width:46%;padding-right:3cqw}
+.cover .kicker{position:absolute;top:6.5cqw;left:5cqw;font-size:1.4cqw}
+.cover .cover-sub{font-size:2.15cqw;line-height:1.28;color:var(--muted);margin-top:3.3cqw}
+.cover .team{position:absolute;bottom:5.3cqw;left:5cqw;font-size:1.45cqw;color:var(--muted)}
+.cover img{position:absolute;right:0;top:13%;width:51%;height:73%;object-fit:cover;object-position: center}
+.cover .photo-credit{position:absolute;right:2cqw;bottom:3cqw;font-size:.95cqw;color:var(--muted)}
+.stage-flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2.45cqw}
+.stage{position:relative;background:#dcebe5;padding:1.75cqw .55cqw;text-align:center;min-height:11.5cqw;display:flex;flex-direction:column;justify-content:center;gap:.7cqw}
+.stage:not(:last-child)::after{content:"→";position:absolute;top:42%;right:-2cqw;color:var(--green);font-size:2cqw}
+.stage .name{font-size:1.7cqw;font-weight:700}.stage strong{font-size:2.5cqw}.stage span{font-size:1.6cqw;color:var(--muted)}
+.stage.bottleneck{background:var(--green);color:white}.stage.bottleneck span{color:white}
+.stage.bottleneck::before{content:"Bottleneck";position:absolute;bottom:-2.1cqw;left:0;width:100%;color:var(--green);font-size:1.52cqw;font-weight:700}
+.route{margin-bottom:1.3cqw}.route-line{display:flex;justify-content:space-between;font-size:1.78cqw;color:var(--muted);margin-bottom:.45cqw}.route-line strong{color:var(--ink)}
+.route .bar{height:1.7cqw;background:transparent}.route.baseline .bar span{background:#a1b8b0}
+.phrase{background:var(--light);padding:1.15cqw 1.5cqw;font-size:2.15cqw;color:var(--green);font-weight:700;line-height:1.25}
+.energy-mix{display:flex;color:white;height:6.2cqw;font-weight:700;font-size:2.05cqw}
+.energy-mix>div{display:flex;align-items:center;justify-content:center}
+.energy-mix .elec{background:var(--green);width:40%}.energy-mix .gas{background:var(--ink);width:60%}
+.chart{height:21cqw;position:relative;display:flex;align-items:flex-end;justify-content:space-around;gap:1.1cqw;padding:2.0cqw .8cqw 2.6cqw 4.0cqw;border-bottom:1px solid #b9cdc5}
+.axis{position:absolute;left:0;top:2cqw;bottom:2.6cqw;width:100%;display:flex;flex-direction:column;justify-content:space-between;z-index:0}
+.tick{display:flex;align-items:center;gap:.6cqw;color:var(--muted);font-size:1.08cqw;line-height:1}
+.tick::after{content:"";height:1px;background:#d2e4de;flex:1}.tick span{width:3.1cqw;text-align:right}
+.col-group{position:relative;height:100%;display:flex;align-items:flex-end;justify-content:center;flex:1;z-index:1}
+.column{position:relative;height:var(--level);width:74%;border-radius:.14cqw .14cqw 0 0;background:var(--fill)}
+.column b{position:absolute;top:-2.2cqw;text-align:center;left:-10%;width:120%;font-size:1.6cqw;white-space:nowrap}
+.col-group label{position:absolute;bottom:-2.1cqw;font-size:1.3cqw;white-space:nowrap}
+.matrix td.pos{background:#d7eee4}.matrix td.neg{background:#f7e5df;color:#8e3d36}
+.decision-metrics{display:flex;flex-direction:column;gap:1.7cqw}
+.qr-panel{padding:1.25cqw 1.6cqw;text-align:center;background:#fff;border:1px solid #c9ddd4;align-self:center}
+.qr-panel img{display:block;width:19.3cqw;height:19.3cqw;margin:0 auto .8cqw;image-rendering:pixelated}
+.qr-panel .button{width:100%;color:white;font-size:1.5cqw;margin-top:.6cqw;padding:1cqw}
+.impl{display:flex;flex-direction:column;gap:2.8cqw}.impl h3{color:var(--green);font-size:2.5cqw;margin-bottom:.7cqw}
+.nav-progress{display:flex;align-items:center;gap:4px;width:min(54%,530px)}
+.nav-progress button{padding:0;min-height:8px;height:8px;border:none;border-radius:2px;flex:1;background:#dcebe5}
+.nav-progress button.seen{background:#8dbfaf}.nav-progress button[aria-current="step"]{background:var(--green);height:10px}
+#count{font-size:14px;color:var(--muted);min-width:3.2em;text-align:center;font-variant-numeric:tabular-nums}
+#slideName{font-size:13px;color:var(--muted);white-space:nowrap}
+@media(max-width:760px) and (orientation:portrait){
+ header{padding:10px 12px}.brand small{display:none}.header-actions{gap:5px}.header-actions .button,header button{font-size:12px;padding:8px}
+ main{display:block;padding:0}.deck{width:100%;aspect-ratio:auto;box-shadow:none;container-type:inline-size;min-height:calc(100dvh - 120px)}.slide{height:auto;min-height:calc(100dvh - 120px);padding:6cqw 5cqw;overflow:visible}.slide-head{margin-bottom:5cqw}
+ .kicker{font-size:3.1cqw;margin-bottom:3cqw}h1{font-size:11cqw}h2{font-size:6.6cqw}h3{font-size:5cqw}.subtitle,.body{font-size:4.3cqw}.subtitle{margin-top:3cqw}.content{gap:5cqw;justify-content:flex-start}.split,.split.wide{grid-template-columns:1fr;gap:6cqw}.metric-number{font-size:9cqw}.metric-number.small{font-size:7cqw}.metric-label,.note{font-size:4cqw;margin-top:2cqw}.source{font-size:2.9cqw;margin-top:6cqw}.cover .kicker,.cover .team,.cover .photo-credit,.cover img{position:static}.cover .cover-text{width:100%;padding:0}.cover .kicker{font-size:3cqw}.cover .cover-sub{font-size:5cqw}.cover img{width:100%;height:auto;margin-top:6cqw}.cover .team{font-size:3.4cqw;margin-top:6cqw}.cover .photo-credit{font-size:2.5cqw;margin-top:2cqw}
+ .bar{height:4.5cqw}.bar-labels{font-size:4.2cqw}.route-line{font-size:4.2cqw}.route .bar{height:4cqw}.stage-flow{grid-template-columns:1fr;gap:5cqw}.stage{min-height:15cqw;padding:3cqw;gap:2cqw}.stage .name{font-size:4.4cqw}.stage strong{font-size:5.5cqw}.stage span{font-size:4cqw}.stage:not(:last-child)::after{content:"↓";top:auto;bottom:-5cqw;right:48%}.stage.bottleneck::before{bottom:auto;top:2cqw;left:auto;right:2cqw;color:white;font-size:2.8cqw;width:auto}.phrase{font-size:4.8cqw;padding:3cqw}.energy-mix{height:14cqw;font-size:4cqw}.qr-panel{padding:4cqw;width:100%}.qr-panel img{width:52cqw;height:52cqw}.qr-panel .button{font-size:4cqw;padding:3cqw}.impl{gap:5cqw}.impl h3{font-size:5.5cqw}
+ table,table.compact,.matrix{font-size:3.5cqw!important}td,th,table.compact td,table.compact th{padding:2cqw 1.3cqw}.chart{height:48cqw;padding:4cqw 1cqw 6cqw 9cqw}.axis{top:4cqw;bottom:6cqw}.tick{font-size:2.6cqw}.tick span{width:7cqw}.column b{font-size:4cqw;top:-5cqw}.col-group label{font-size:3.1cqw;bottom:-5cqw}.decision-metrics{gap:4cqw}footer{position:sticky;bottom:0;z-index:10;padding:8px 12px;flex-wrap:wrap;gap:8px}#slideName{display:none}.nav-progress{width:100%;order:2}.controls{margin-left:auto}
+}
+@media print{body{display:block;background:#fff}header,footer{display:none!important}main{display:block;padding:0}.deck{width:100%;height:auto;aspect-ratio:auto;box-shadow:none}.slide{display:flex!important;aspect-ratio:16/9;height:auto;page-break-after:always;break-after:page;print-color-adjust:exact;-webkit-print-color-adjust:exact}.slide:last-child{page-break-after:auto}}
+@page{size:landscape;margin:0}
+</style>
+</head>
+<body>
+<header>
+<a href="/" class="brand" aria-label="CARBON home"><strong>CARBON.</strong><small>INDUSTRIAL CLIMATE OS</small></a>
+<div class="header-actions"><a class="button" href="/#demo">Simulation ↗</a><button id="fs" aria-label="Toggle fullscreen">Full screen</button></div>
+</header>
+<main>
+<div class="deck" aria-label="CARBON IE101 presentation">
+<article class="slide cover active" data-name="Introduction">
+<div class="kicker">CARBON / Industrial Climate OS</div>
+<div class="cover-text"><h1>The factory<br>behind <span style="color:var(--green)">clean</span></h1><p class="cover-sub">One everyday product. A system of engineering decisions.</p></div>
+<img src="../assets/virtual-plant.webp" alt="Illustrative powder detergent factory">
+<div class="team">IE101 · Gebze Technical University · Group 3</div>
+<div class="photo-credit">Concept illustration</div>
+</article>
+
+<article class="slide" data-name="Observe">
+<div class="slide-head"><div class="kicker">Observe</div><h2>Our model factory serves 90 tonnes a day</h2><p class="subtitle">A powder detergent plant, from incoming materials to packaged product</p></div>
+<div class="content" style="gap:3.1cqw"><h3>How much can we make?</h3><div class="split"><div><div class="metric-number">90 t/day</div><div class="metric-label">Aggregate demand</div></div><div><div class="metric-number">100 t/day</div><div class="metric-label">Modeled line capacity</div></div></div>
+<div><div class="bar" aria-label="90 percent capacity utilization"><span style="width:90%"></span></div><div class="bar-labels"><b>90% utilization</b><span class="muted">10 t/day spare capacity</span></div></div>
+<p class="body">6 days/week &nbsp; | &nbsp; 300 days/year &nbsp; | &nbsp; 20 net operating hours/day</p></div>
+<p class="source">Source: CARBON final report, §§1, 3.1. Model case assumptions. <a href="/#observe">View the case study ↗</a></p>
+</article>
+
+<article class="slide" data-name="Identify">
+<div class="slide-head"><div class="kicker">Identify</div><h2>Two products share the same production line</h2><p class="subtitle">Intensive detergent needs 50% more energy per tonne</p></div>
+<div class="content"><table><thead><tr><th>Model input</th><th>Standard</th><th>Intensive</th></tr></thead><tbody><tr><td>Current output</td><td>55 t/day</td><td>35 t/day</td></tr><tr><td>Energy</td><td>400 kWh/t</td><td>600 kWh/t</td></tr><tr><td>Variable cost</td><td>€180/t</td><td>€220/t</td></tr></tbody></table>
+<div class="split" style="margin-top:1cqw"><div><div class="metric-number">43,000</div><div class="metric-label">kWh/day in the baseline</div></div><div><div class="metric-number">€17,600</div><div class="metric-label">Variable cost/day</div></div></div></div>
+<p class="source">Source: CARBON final report, Table 2. Specific energy and variable cost are assumed.</p>
+</article>
+
+<article class="slide" data-name="Analysis">
+<div class="slide-head"><div class="kicker">Analysis</div><h2>Spray drying sets the capacity of the entire line</h2><p class="subtitle">Modeled stage capacities, based on 20 net operating hours/day</p></div>
+<div class="content" style="gap:4.5cqw"><div class="stage-flow" aria-label="Production flow: reception, mixing, spray drying, finishing, packing"><div class="stage"><div class="name">Reception</div><strong>8.0 t/h</strong><span>160 t/day</span></div><div class="stage"><div class="name">Mixing</div><strong>6.0 t/h</strong><span>120 t/day</span></div><div class="stage bottleneck"><div class="name">Spray drying</div><strong>5.0 t/h</strong><span>100 t/day</span></div><div class="stage"><div class="name">Finishing</div><strong>6.0 t/h</strong><span>120 t/day</span></div><div class="stage"><div class="name">Packing</div><strong>6.5 t/h</strong><span>130 t/day</span></div></div>
+<div><div class="bar"><span style="width:90%"></span></div><div class="bar-labels"><strong>18 h active drying</strong><b>2 h capacity buffer</b></div><p class="body" style="margin-top:1.5cqw">5 t/h × (24 − 4 h planned stoppage) = 100 t/day</p></div></div>
+<p class="source">Source: CARBON final report, Table 3. Historical dryer benchmark: JICA, Table 2.8 (PDF p. 89). <a href="/#performance">Capacity analysis ↗</a></p>
+</article>
+
+<article class="slide" data-name="Layout & inventory">
+<div class="slide-head"><div class="kicker">Analysis</div><h2>Shorter routes and smaller lots reduce operating burden</h2><p class="subtitle">Material handling and inventory are evaluated separately from energy savings</p></div>
+<div class="content"><div class="split"><div><h3 style="margin-bottom:1.8cqw">Facility layout</h3><div class="route baseline"><div class="route-line"><span>Current route</span><strong>120 m</strong></div><div class="bar"><span style="width:100%"></span></div></div><div class="route"><div class="route-line"><span>Proposed route</span><strong>80 m</strong></div><div class="bar"><span style="width:66.6667%"></span></div></div><div class="metric-number" style="margin-top:3cqw">−33.3%</div><div class="metric-label">Load-distance (tonne-metres/day)</div><p class="note" style="margin-top:1cqw">€21,600/year gross movement-cost opportunity</p></div>
+<div><h3 style="margin-bottom:1.8cqw">Inventory management</h3><table><thead><tr><th>Ordering policy</th><th>Lot size</th></tr></thead><tbody><tr><td>Current</td><td>1,000 t</td></tr><tr><td>EOQ at LP mix</td><td>477.49 t</td></tr></tbody></table><div class="metric-number" style="margin-top:2.2cqw">−22.23%</div><div class="metric-label">Annual inventory cycle cost at LP demand</div></div></div></div>
+<p class="source">Source: CARBON final report, Tables 5–6. Gross model savings before implementation costs. <a href="/#layout">Layout ↗</a> · <a href="/#inventory">Inventory ↗</a></p>
+</article>
+
+<article class="slide" data-name="Linear programming">
+<div class="slide-head"><div class="kicker">Develop solutions</div><h2>Linear programming changes the product mix</h2><p class="subtitle">Meet aggregate demand while minimizing daily energy at unchanged throughput</p></div>
+<div class="content"><div class="split"><div><h3 style="margin-bottom:1.2cqw">Decision variables (tonnes/day)</h3><p class="body">xₛ = Standard &nbsp;&nbsp; xᵢ = Intensive</p><div class="phrase" style="margin:2.1cqw 0">min E = 400xₛ + 600xᵢ</div><div style="font-size:2cqw;line-height:1.6;font-weight:700">xₛ + xᵢ = 90 &nbsp; (capacity ≤ 100)<br>xₛ ≥ 30, xᵢ ≥ 20</div><p class="note" style="margin-top:1.6cqw">40 t/day of demand is flexible.</p></div>
+<div><table><thead><tr><th>Product</th><th>Baseline</th><th>LP</th></tr></thead><tbody><tr><td>Standard</td><td>55 t</td><td>70 t</td></tr><tr><td>Intensive</td><td>35 t</td><td>20 t</td></tr><tr><td>Total</td><td>90 t</td><td>90 t</td></tr></tbody></table><div class="metric-number small" style="margin-top:2.1cqw">3,000 kWh/day</div><div class="metric-label">Less energy and €600/day lower modeled variable cost</div></div></div></div>
+<p class="source">Source: CARBON final report, §4.1, Table 7. Flexible demand and unit costs are model assumptions. <a href="/#simulation">Production planner ↗</a></p>
+</article>
+
+<article class="slide" data-name="Carbon accounting">
+<div class="slide-head"><div class="kicker">Develop solutions / carbon accounting</div><h2>We calculate carbon by energy carrier</h2><p class="subtitle">Baseline and LP use an assumed 40% electricity / 60% gas split</p></div>
+<div class="content"><div class="energy-mix" aria-label="40 percent electricity, 60 percent natural gas"><div class="elec">40% electricity</div><div class="gas">60% natural gas (LHV)</div></div>
+<div class="split" style="margin:1.2cqw 0"><div><div class="metric-number">0.462</div><div class="metric-label">kg CO₂e/kWh electricity</div></div><div><div class="metric-number">0.2021562</div><div class="metric-label">kg CO₂e/kWh natural gas</div></div></div>
+<div class="phrase" style="color:var(--ink)">Daily CO₂e = electricity × 0.462 + gas × 0.2021562</div><p class="note">Operational energy emissions only. Grid losses included; no full corporate inventory.</p></div>
+<p class="source">Source: CARBON final report, §3.2. ETKB 2024 distribution-point factor, IPCC 2006 and AR5. <a href="/#sources">Evidence ↗</a></p>
+</article>
+
+<article class="slide" data-name="Comparative results">
+<div class="slide-head"><div class="kicker">Evaluate / comparative results</div><h2>All three scenarios deliver 90 tonnes per day</h2><p class="subtitle">Alternative A optimizes the mix. B adds expected waste heat recovery (WHR).</p></div>
+<div class="content"><div class="split results-grid"><div><h3>Annual CO₂e (t/year)</h3><div class="chart" role="img" aria-label="Annual carbon emissions: baseline 3948.61 tonnes, LP 3673.12 tonnes, LP and WHR 3545.45 tonnes">
+<div class="axis"><div class="tick"><span>4,500</span></div><div class="tick"><span>3,000</span></div><div class="tick"><span>1,500</span></div><div class="tick"><span>0</span></div></div>
+<div class="col-group"><div class="column" style="--level:87.7469%;--fill:#a1b8b0"><b>3,949</b></div><label>Baseline</label></div>
+<div class="col-group"><div class="column" style="--level:81.6249%;--fill:#389e8b"><b>3,673</b></div><label>A: LP</label></div>
+<div class="col-group"><div class="column" style="--level:78.7878%;--fill:#087d6b"><b>3,545</b></div><label>B: LP + WHR</label></div></div></div>
+<div><h3 style="margin-bottom:1.3cqw">Other performance indicators</h3><table class="compact"><thead><tr><th>Measure</th><th>Base</th><th>A</th><th>B</th></tr></thead><tbody><tr><td>MWh/day</td><td>43.0</td><td>40.0</td><td>37.702</td></tr><tr><td>m TRY/year</td><td>33.22</td><td>30.90</td><td>29.75</td></tr><tr><td>CO₂e reduction</td><td>—</td><td>6.98%</td><td>10.21%</td></tr></tbody></table><div class="metric-number small" style="margin-top:2cqw">403.16 t CO₂e/year</div><div class="metric-label">Expected reduction, B vs baseline</div></div></div></div>
+<p class="source">Source: CARBON final report, Tables 9–10. 300 days/year; annual cost includes energy and WHR maintenance, excludes CAPEX. <a href="/#integrated">Live comparison ↗</a></p>
+</article>
+
+<article class="slide" data-name="Decision tree">
+<div class="slide-head"><div class="kicker">Evaluate / decision tree</div><h2>WHR pays off only in the strong cases</h2><p class="subtitle">Incremental five-year net benefit of WHR over LP, in million TRY</p></div>
+<div class="content"><div class="split wide"><div><h3 style="margin-bottom:1.3cqw">Performance and price cases</h3><table class="matrix" style="font-size:1.65cqw"><thead><tr><th>Gas saving</th><th>Low 0.80×</th><th>Base 1.00×</th><th>High 1.35×</th></tr></thead><tbody><tr><td>Strong: 15% (60%)</td><td class="pos">+4.68</td><td class="pos">+6.62</td><td class="pos">+10.02</td></tr><tr><td>Weak: 3% (40%)</td><td class="neg">−2.05</td><td class="neg">−1.79</td><td class="neg">−1.33</td></tr><tr><td>Price probability</td><td>25%</td><td>50%</td><td>25%</td></tr></tbody></table><p class="body" style="margin-top:2cqw">CAPEX 2.5m TRY &nbsp; | &nbsp; OPEX 120k TRY/year</p><p class="note" style="margin-top:1.2cqw">Expected gas saving: 10.2%; +150 kWh/day electricity</p></div>
+<div class="decision-metrics"><div><div class="metric-number small">+3.496m</div><div class="metric-label">TRY expected incremental five-year net benefit</div></div><div><div class="metric-number small">40%</div><div class="metric-label">Modeled probability of a five-year loss</div></div><p class="note">2.17-year payback at base tariff (expected performance)<br>5.55% five-year gas-saving threshold</p></div></div></div>
+<p class="source">Source: CARBON final report, Tables 8, 11. Illustrative probabilities, five years undiscounted. <a href="/#integrated">Decision tree ↗</a></p>
+</article>
+
+<article class="slide" data-name="Operational uncertainty">
+<div class="slide-head"><div class="kicker">Evaluate / operational uncertainty</div><h2>What if tomorrow’s capacity falls to 80 tonnes?</h2><p class="subtitle">A 10 t/day shortfall appears against the 90 t/day demand</p></div>
+<div class="content"><table><thead><tr><th>Response</th><th>Daily delivery</th><th>Unmet demand</th><th>Extra premium</th></tr></thead><tbody><tr><td>Backlog</td><td>80 t</td><td>10 t</td><td>€0*</td></tr><tr><td>Overtime</td><td>90 t</td><td>0 t</td><td>€600</td></tr><tr><td>External supply</td><td>90 t</td><td>0 t</td><td>€1,000</td></tr></tbody></table><h3 style="color:var(--green);margin-top:1.5cqw">Overtime is the lowest modeled premium that meets demand.</h3><p class="note">*Backlog penalties excluded. Overtime requires safe operating, labor and material availability.</p></div>
+<p class="source">Source: CARBON final report, Table 12. Overtime and outsourcing conditional. <a href="/#uncertainty">Risk lab ↗</a></p>
+</article>
+
+<article class="slide" data-name="Implement">
+<div class="slide-head"><div class="kicker">Implement</div><h2>You've studied the factory. Now run it</h2><p class="subtitle">Try production planning, a disruption and an investment scenario</p></div>
+<div class="content"><div class="split wide equal"><div class="impl"><div><h3>Validate first</h3><p class="body">Measure actual demand flexibility, energy use and throughput.</p></div><div><h3>Pilot the operational plan</h3><p class="body">Test LP, layout and EOQ. Validate heat recovery before approval.</p></div><p class="body">CARBON / Industrial Climate OS</p></div>
+<div class="qr-panel"><img src="data:image/png;base64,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" alt="Scan this QR code to open the CARBON guided simulation"><a class="button primary" href="/#demo" target="_blank" rel="noopener">Open the digital simulation ↗</a><p class="note" style="margin-top:.8cqw">Scan or open the link to run the model.</p></div></div></div>
+<p class="source">Source: CARBON final report, §6. Simulation defaults match the final report and integrated Excel model (v2.0).</p>
+</article>
+</div>
+</main>
+<footer><nav id="progress" class="nav-progress" aria-label="Select slide"></nav><span id="slideName" aria-live="polite"></span><div class="controls"><button id="prev" aria-label="Previous slide">←</button><span id="count" aria-live="polite">1 / 11</span><button id="next" aria-label="Next slide" class="primary">Next →</button></div></footer>
+<script>
+"use strict";
+const slides=[...document.querySelectorAll(".slide")],progress=document.getElementById("progress"),prev=document.getElementById("prev"),next=document.getElementById("next"),count=document.getElementById("count"),slideName=document.getElementById("slideName"),fs=document.getElementById("fs");
+let current=0;
+slides.forEach((slide,i)=>{const b=document.createElement("button");b.type="button";b.setAttribute("aria-label","Slide "+(i+1)+": "+slide.dataset.name);b.title=(i+1)+" · "+slide.dataset.name;b.addEventListener("click",()=>show(i));progress.append(b)});
+function show(i,{updateHash=true}={}){
+ current=Math.max(0,Math.min(slides.length-1,i));
+ slides.forEach((slide,j)=>{slide.classList.toggle("active",j===current);slide.setAttribute("aria-hidden",String(j!==current))});
+ Array.from(progress.children).forEach((b,j)=>{b.classList.toggle("seen",j<current);if(j===current)b.setAttribute("aria-current","step");else b.removeAttribute("aria-current")});
+ prev.disabled=current===0;next.disabled=current===slides.length-1;next.textContent=current===slides.length-1?"End":"Next →";
+ count.textContent=(current+1)+" / "+slides.length;slideName.textContent=slides[current].dataset.name;
+ if(updateHash)history.replaceState(null,"","#"+(current+1));
+ window.scrollTo({top:0,behavior:"instant"});
+}
+function fromHash(){show((parseInt(location.hash.slice(1),10)||1)-1,{updateHash:false})}
+prev.addEventListener("click",()=>show(current-1));next.addEventListener("click",()=>show(current+1));window.addEventListener("hashchange",fromHash);
+document.addEventListener("keydown",e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName))return;
+ if(e.key===" "&&/BUTTON|A/.test(document.activeElement?.tagName))return;
+ if(["ArrowRight","PageDown"," "].includes(e.key)){e.preventDefault();show(current+1)}
+ else if(["ArrowLeft","PageUp"].includes(e.key)){e.preventDefault();show(current-1)}
+ else if(e.key==="Home"){e.preventDefault();show(0)}
+ else if(e.key==="End"){e.preventDefault();show(slides.length-1)}
+ else if(e.key.toLowerCase()==="f"){e.preventDefault();fs.click()}
+});
+fs.addEventListener("click",async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{fs.textContent="Full screen unavailable"}});
+document.addEventListener("fullscreenchange",()=>{fs.textContent=document.fullscreenElement?"Exit full screen":"Full screen"});
+let startX=0,startY=0;
+const deck=document.querySelector(".deck");deck.addEventListener("touchstart",e=>{startX=e.changedTouches[0].screenX;startY=e.changedTouches[0].screenY},{passive:true});
+deck.addEventListener("touchend",e=>{const dx=e.changedTouches[0].screenX-startX,dy=e.changedTouches[0].screenY-startY;if(Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.6)show(current+(dx<0?1:-1))},{passive:true});
+fromHash();
+</script>
+</body>
+</html>
