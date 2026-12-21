@@ -1,0 +1,18 @@
+const assert=require('node:assert/strict'),M=require('./model.js');
+const near=(a,b,e=1e-6)=>assert.ok(Math.abs(a-b)<=e, a+' != '+b);
+const m=M.calculate();
+assert.equal(m.feasible,true);assert.deepEqual([m.baseline.a,m.baseline.b,m.lp.a,m.lp.b],[55,35,70,20]);
+near(m.baseline.total,43000);near(m.lp.total,40000);near(m.whr.total,37702);
+near(m.baseline.dailyCO2,13162.02996);near(m.lp.dailyCO2,12243.7488);near(m.whr.dailyCO2,11818.1704224);
+near(m.baseline.annualCO2,3948.608988);near(m.lp.annualCO2,3673.12464);near(m.whr.annualCO2,3545.45112672);
+near(m.lp.annualEnergyCost,30898627.76);near(m.whr.annualOperatingCost,29747109.95288);
+near(m.emv,3495998.624435);near(m.lossProbability,.4);near(m.payback,2.17104762474548);near(m.breakEven,.05552091529610881);
+near(m.branches.reduce((s,b)=>s+b.probability,0),1);near(m.expectedCosts.lp-m.expectedCosts.whr,m.emv);
+near(m.eoq,477.4934554525329);near(m.annualInventorySaving,2730.130890949342);near(m.layout.annualSaving,21600);
+const risk=M.stress({},20,60);near(risk.base,80);near(risk.rows[1][1],90);near(risk.rows[1][2],600);near(risk.rows[2][2],1000);
+near(M.stress({},0,20).base,47.368421052631575);
+assert.equal(M.calculate({demand:110}).feasible,false);assert.equal(M.calculate({demand:50,minB:30}).feasible,false);
+assert.equal(M.stress({demand:50,minB:30},0,60),null);
+assert.equal(M.calculate({prob:.1}).lossProbability,.9);assert.ok(M.calculate({prob:.1}).emv<0);
+assert.ok(M.calculate({gasBasis:1}).emv<m.emv);
+console.log('Canonical model tests passed.');
